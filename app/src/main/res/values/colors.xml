@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bảng màu xanh mới từ yêu cầu -->
+    <color name="blue_800">#184785</color>
+    <color name="blue_700">#1B4F93</color>
+    <color name="blue_600">#205AA7</color>
+    <color name="blue_500">#426EB4</color>
+    <color name="blue_400">#7388C1</color>
+    <color name="blue_300">#94AAD6</color>
+    <color name="blue_200">#BFCAE6</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Ánh xạ các màu hệ thống -->
+    <color name="purple_200">#BFCAE6</color>
+    <color name="purple_500">#1B4F93</color>
+    <color name="purple_700">#184785</color>
+    <color name="teal_200">#426EB4</color>
+    <color name="teal_700">#205AA7</color>
+</resources>
